@@ -1,0 +1,57 @@
+{
+  "request": {
+    "entries": [
+      {
+        "term": "Tools",
+        "ranges": [
+          {
+            "start": 4,
+            "end": 5
+          },
+          {
+            "start": 3,
+            "end": 3
+          }
+        ]
+      },
+      {
+        "term": "Tools",
+        "ranges": [
+          {
+            "start": 9,
+            "end": 9
+          }
+        ]
+      },
+      {
+        "term": "Tools",
+        "subentry": "Setup",
+        "ranges": [
+          {
+            "start": 3,
+            "end": 3
+          }
+        ]
+      }
+    ]
+  },
+  "result": {
+    "entries": [
+      {
+        "term": "Tools",
+        "subentry": null,
+        "locators": [
+          "3–5",
+          "9"
+        ]
+      },
+      {
+        "term": "Tools",
+        "subentry": "Setup",
+        "locators": [
+          "3"
+        ]
+      }
+    ]
+  }
+}
